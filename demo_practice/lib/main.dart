@@ -83,7 +83,46 @@ class MyApp extends StatelessWidget {
                 ),
               ),
 
-              TextFormField(),
+              SizedBox(height: 18),
+
+              TextFormField(
+                decoration: InputDecoration(
+                  hintText: 'Email',
+                  prefixIcon: Icon(Icons.email_outlined),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(15),
+                  ),
+                ),
+              ),
+              SizedBox(height: 12),
+              TextFormField(
+                decoration: InputDecoration(
+                  hintText: 'Password',
+                  prefixIcon: Icon(Icons.lock_outline),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(15),
+                  ),
+                ),
+              ),
+              SizedBox(height: 10),
+              Align(
+                alignment: Alignment.centerRight,
+                child: GestureDetector(
+                  onTap: () {
+                    // forget password action
+                  },
+                  child: Text(
+                    'Forget Password?',
+                    style: TextStyle(
+                      fontSize: 15,
+                      decoration: TextDecoration.underline,
+                      color: Colors.blue,
+                    ),
+                  ),
+                ),
+              ),
+
+              SizedBox(height: 120),
               Container(
                 height: 50,
                 width: 360,
